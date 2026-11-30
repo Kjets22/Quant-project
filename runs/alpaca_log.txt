@@ -28570,3 +28570,581 @@
 2026-11-27 21:01:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
 2026-11-27 21:01:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
 2026-11-27 21:02:39Z  A/B cycle done | signals=0 open=13 pending=1 closed=2170
+2026-11-27 21:31:03Z  A/B cycle | equity=$98,227.71 day=-243.37 dd=3203.63 | session=ext
+2026-11-27 21:31:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 21:31:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 21:31:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 21:31:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 21:32:31Z  A/B cycle done | signals=0 open=13 pending=1 closed=2170
+2026-11-27 21:46:03Z  A/B cycle | equity=$98,227.19 day=-243.89 dd=3204.15 | session=ext
+2026-11-27 21:46:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 21:46:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 21:46:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 21:46:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 21:47:32Z  A/B cycle done | signals=0 open=13 pending=1 closed=2170
+2026-11-27 22:01:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-27 22:01:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 22:01:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 22:01:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 22:01:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 22:02:28Z    SIGNAL v4 XLE bar=2026-11-27 21:30:00 p=0.297 sig_px=62.02 tgt=62.58 stop=61.88 qty=16
+2026-11-27 22:02:35Z  A/B cycle done | signals=1 open=13 pending=3 closed=2170
+2026-11-27 22:16:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-27 22:16:03Z    MISSED lmt v4 XLE (limit 62.02 never filled)
+2026-11-27 22:16:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 22:16:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 22:16:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 22:16:07Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 22:17:00Z    SIGNAL v3 JPM bar=2026-11-27 21:30:00 p=0.540 sig_px=324.70 tgt=326.27 stop=323.66 qty=3
+2026-11-27 22:17:24Z    SIGNAL v6 TLT bar=2026-11-27 21:00:00 p=0.262 sig_px=81.23 tgt=82.74 stop=81.01 qty=12
+2026-11-27 22:17:29Z  A/B cycle done | signals=2 open=13 pending=3 closed=2171
+2026-11-27 22:31:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-27 22:31:04Z    MISSED lmt v3 JPM (limit 324.70 never filled)
+2026-11-27 22:31:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 22:31:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 22:31:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 22:31:07Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 22:32:36Z  A/B cycle done | signals=0 open=13 pending=2 closed=2172
+2026-11-27 22:46:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-27 22:46:04Z    MISSED mkt v4 XLE (limit 62.02 never filled)
+2026-11-27 22:46:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 22:46:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 22:46:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 22:46:07Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 22:47:31Z  A/B cycle done | signals=0 open=13 pending=1 closed=2173
+2026-11-27 23:01:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-27 23:01:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 23:01:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 23:01:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 23:01:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 23:02:30Z  A/B cycle done | signals=0 open=13 pending=1 closed=2173
+2026-11-27 23:16:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-27 23:16:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 23:16:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 23:16:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 23:16:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 23:17:28Z  A/B cycle done | signals=0 open=13 pending=1 closed=2173
+2026-11-27 23:31:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-27 23:31:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 23:31:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 23:31:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 23:31:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 23:32:30Z  A/B cycle done | signals=0 open=13 pending=1 closed=2173
+2026-11-27 23:46:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-27 23:46:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 23:46:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 23:46:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-27 23:46:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-27 23:47:30Z  A/B cycle done | signals=0 open=13 pending=1 closed=2173
+2026-11-28 00:01:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-28 00:01:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-28 00:01:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-28 00:01:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-28 00:01:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-28 00:02:58Z    SIGNAL v7 TLT bar=2026-11-27 21:00:00 p=0.087 sig_px=81.23 tgt=82.97 stop=81.06 qty=12
+2026-11-28 00:03:54Z  A/B cycle done | signals=1 open=13 pending=3 closed=2173
+2026-11-28 00:16:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-28 00:16:04Z    MISSED lmt v7 TLT (limit 81.23 never filled)
+2026-11-28 00:16:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-28 00:16:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-28 00:16:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-28 00:16:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-28 00:17:30Z  A/B cycle done | signals=0 open=13 pending=2 closed=2174
+2026-11-28 00:31:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-28 00:31:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-28 00:31:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-28 00:31:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-28 00:31:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-28 00:32:38Z  A/B cycle done | signals=0 open=13 pending=2 closed=2174
+2026-11-28 00:46:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=ext
+2026-11-28 00:46:03Z    MISSED mkt v7 TLT (limit 81.23 never filled)
+2026-11-28 00:46:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-28 00:46:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-28 00:46:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-28 00:46:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-28 00:47:36Z  A/B cycle done | signals=0 open=13 pending=1 closed=2175
+2026-11-28 01:01:03Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=closed
+2026-11-28 01:16:02Z  A/B cycle | equity=$98,220.54 day=-250.54 dd=3210.80 | session=closed
+2026-11-30 09:01:09Z  A/B cycle | equity=$98,242.90 day=+166.90 dd=3188.44 | session=ext
+2026-11-30 09:01:10Z    MISSED mkt v3 JPM (limit 323.24 never filled)
+2026-11-30 09:01:11Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 09:01:12Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 09:01:13Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 09:01:14Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 09:01:15Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 09:01:16Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 09:01:17Z    CLOSED mkt v6 QQQ TIME pnl=+0.00
+2026-11-30 09:01:19Z    CLOSED lmt vP QQQ TIME pnl=+0.00
+2026-11-30 09:04:22Z  A/B cycle done | signals=0 open=11 pending=0 closed=2178
+2026-11-30 09:16:03Z  A/B cycle | equity=$98,240.78 day=+164.78 dd=3190.56 | session=ext
+2026-11-30 09:16:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 09:16:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 09:16:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 09:16:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 09:16:07Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 09:16:08Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 09:17:43Z  A/B cycle done | signals=0 open=11 pending=0 closed=2178
+2026-11-30 09:31:03Z  A/B cycle | equity=$98,237.87 day=+161.87 dd=3193.47 | session=ext
+2026-11-30 09:31:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 09:31:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 09:31:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 09:31:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 09:31:07Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 09:31:08Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 09:32:40Z  A/B cycle done | signals=0 open=11 pending=0 closed=2178
+2026-11-30 09:46:03Z  A/B cycle | equity=$98,239.04 day=+163.04 dd=3192.30 | session=ext
+2026-11-30 09:46:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 09:46:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 09:46:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 09:46:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 09:46:07Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 09:46:08Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 09:46:30Z    SIGNAL v3 AAPL bar=2026-11-30 09:00:00 p=0.524 sig_px=358.12 tgt=360.01 stop=356.85 qty=2
+2026-11-30 09:47:44Z  A/B cycle done | signals=1 open=11 pending=2 closed=2178
+2026-11-30 10:01:03Z  A/B cycle | equity=$98,238.80 day=+162.80 dd=3192.54 | session=ext
+2026-11-30 10:01:03Z    FILLED mkt v3 AAPL @ 358.28 (signal 358.12, slip +4.6 bps)
+2026-11-30 10:01:04Z    MISSED lmt v3 AAPL (limit 358.12 never filled)
+2026-11-30 10:01:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 10:01:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 10:01:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 10:01:07Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 10:01:08Z    CLOSED mkt v6 AAPL TIME pnl=+15.70
+2026-11-30 10:01:09Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 10:02:49Z  A/B cycle done | signals=0 open=11 pending=0 closed=2180
+2026-11-30 10:16:03Z  A/B cycle | equity=$98,241.92 day=+165.92 dd=3189.42 | session=ext
+2026-11-30 10:16:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 10:16:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 10:16:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 10:16:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 10:16:07Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 10:17:41Z  A/B cycle done | signals=0 open=11 pending=0 closed=2180
+2026-11-30 10:31:03Z  A/B cycle | equity=$98,237.47 day=+161.47 dd=3193.87 | session=ext
+2026-11-30 10:31:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 10:31:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 10:31:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 10:31:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 10:31:07Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 10:32:43Z  A/B cycle done | signals=0 open=11 pending=0 closed=2180
+2026-11-30 10:46:03Z  A/B cycle | equity=$98,235.89 day=+159.89 dd=3195.45 | session=ext
+2026-11-30 10:46:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 10:46:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 10:46:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 10:46:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 10:46:07Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 10:47:44Z  A/B cycle done | signals=0 open=11 pending=0 closed=2180
+2026-11-30 13:46:16Z  A/B cycle | equity=$97,806.55 day=-269.45 dd=3624.79 | session=ext
+2026-11-30 13:46:19Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 13:46:20Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 13:46:22Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 13:46:23Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 13:46:24Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 13:49:26Z    SIGNAL v7 MSFT bar=2026-11-30 12:00:00 p=0.097 sig_px=492.35 tgt=538.29 stop=487.76 qty=2
+2026-11-30 13:49:29Z    SIGNAL vC XLE bar=2026-11-30 12:00:00 p=0.006 sig_px=62.20 tgt=70.40 stop=61.38 qty=16
+2026-11-30 13:49:31Z    OPT QUEUED XLE (options market closed; buying at next open)
+2026-11-30 13:49:38Z  A/B cycle done | signals=2 open=11 pending=4 closed=2180
+2026-11-30 14:01:07Z  A/B cycle | equity=$97,805.57 day=-270.43 dd=3625.77 | session=ext
+2026-11-30 14:01:08Z    FILLED mkt v7 MSFT @ 492.78 (signal 492.35, slip +8.7 bps)
+2026-11-30 14:01:08Z    FILLED lmt v7 MSFT @ 492.30 (signal 492.35, slip -1.0 bps)
+2026-11-30 14:01:09Z    FILLED mkt vC XLE @ 62.18 (signal 62.20, slip -3.5 bps)
+2026-11-30 14:01:09Z    FILLED lmt vC XLE @ 62.18 (signal 62.20, slip -3.5 bps)
+2026-11-30 14:01:10Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 14:01:11Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 14:01:11Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 14:01:12Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 14:01:13Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 14:02:54Z  A/B cycle done | signals=0 open=15 pending=0 closed=2180
+2026-11-30 14:16:14Z  A/B cycle | equity=$97,806.29 day=-269.71 dd=3625.05 | session=ext
+2026-11-30 14:16:16Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 14:16:18Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 14:16:19Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 14:16:20Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 14:16:21Z    [time-exit order failed AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"} — retrying next cycle]
+2026-11-30 14:18:06Z    SIGNAL v4 SPY bar=2026-11-30 13:45:00 p=0.254 sig_px=730.33 tgt=734.09 stop=729.39 qty=1
+2026-11-30 14:18:07Z    SIGNAL v4 AAPL bar=2026-11-30 13:45:00 p=0.286 sig_px=358.01 tgt=360.00 stop=357.51 qty=2
+2026-11-30 14:18:09Z    SIGNAL v6 JPM bar=2026-11-30 13:00:00 p=0.276 sig_px=323.27 tgt=332.89 stop=321.90 qty=3
+2026-11-30 14:18:11Z    SIGNAL vC XLE bar=2026-11-30 13:00:00 p=0.007 sig_px=62.18 tgt=70.03 stop=61.39 qty=16
+2026-11-30 14:18:17Z  A/B cycle done | signals=4 open=15 pending=4 closed=2180
+2026-11-30 14:31:04Z  A/B cycle | equity=$98,124.48 day=+48.48 dd=3306.86 | session=rth
+2026-11-30 14:31:05Z    FILLED mkt v4 SPY @ 730.53 (signal 730.33, slip +2.8 bps)
+2026-11-30 14:31:06Z    MISSED lmt v4 SPY (limit 730.33 never filled)
+2026-11-30 14:31:06Z    FILLED mkt v4 AAPL @ 358.27 (signal 358.01, slip +7.3 bps)
+2026-11-30 14:31:07Z    FILLED lmt v4 AAPL @ 357.40 (signal 358.01, slip -17.0 bps)
+2026-11-30 14:31:08Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 14:31:09Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 14:31:10Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 14:31:11Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 14:31:12Z    CLOSED lmt v6 AAPL TIME pnl=+18.01
+2026-11-30 14:31:13Z    CLOSED mkt v6 XLE TARGET pnl=+39.04
+2026-11-30 14:31:37Z    [opt skip XLE261209C00062000: spread uninvestable bid=0.91 ask=1.66]
+2026-11-30 14:33:11Z  A/B cycle done | signals=0 open=16 pending=0 closed=2183
+2026-11-30 14:46:05Z  A/B cycle | equity=$98,105.73 day=+29.73 dd=3325.61 | session=rth
+2026-11-30 14:46:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 14:46:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 14:46:07Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 14:46:08Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 14:48:18Z  A/B cycle done | signals=0 open=16 pending=0 closed=2183
+2026-11-30 14:56:05Z  A/B cycle | equity=$97,961.92 day=-114.08 dd=3469.42 | session=rth
+2026-11-30 14:56:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 14:56:08Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 14:56:09Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 14:56:10Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 14:56:14Z    CLOSED mkt v6 TLT STOP pnl=-2.28
+2026-11-30 14:56:14Z    CLOSED lmt v6 TLT STOP pnl=-2.28
+2026-11-30 14:58:49Z  A/B cycle done | signals=0 open=14 pending=0 closed=2185
+2026-11-30 15:01:04Z  A/B cycle | equity=$97,922.74 day=-153.26 dd=3508.60 | session=rth
+2026-11-30 15:01:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:01:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:01:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:01:07Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:01:12Z    CLOSED mkt v4 AAPL STOP pnl=-2.16
+2026-11-30 15:01:13Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"3","held_for_orders":"2","message":"insufficient qty available for order (requested: 2, available: 1)","related_orders":["3d12d111-6466-438f-98ff-7ff814f48a90"],"symbol":"AAPL"}]
+2026-11-30 15:02:48Z  A/B cycle done | signals=0 open=13 pending=0 closed=2186
+2026-11-30 15:06:03Z  A/B cycle | equity=$97,828.11 day=-247.89 dd=3603.23 | session=rth
+2026-11-30 15:06:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:06:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:06:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:06:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:06:08Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:06:11Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:07:42Z  A/B cycle done | signals=0 open=13 pending=0 closed=2186
+2026-11-30 15:11:04Z  A/B cycle | equity=$97,829.31 day=-246.69 dd=3602.03 | session=rth
+2026-11-30 15:11:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:11:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:11:07Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:11:09Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:11:12Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:11:16Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:12:43Z    SIGNAL v6 MSFT bar=2026-11-30 14:00:00 p=0.219 sig_px=493.21 tgt=518.84 stop=489.54 qty=2
+2026-11-30 15:12:52Z    SIGNAL vM DIA SHORT bar=2026-11-30 14:55:00 sig_px=508.14 tgt=504.06 stop=510.18 qty=1
+2026-11-30 15:12:56Z  A/B cycle done | signals=2 open=13 pending=4 closed=2186
+2026-11-30 15:16:03Z  A/B cycle | equity=$97,828.82 day=-247.18 dd=3602.52 | session=rth
+2026-11-30 15:16:04Z    FILLED mkt v6 MSFT @ 492.70 (signal 493.21, slip -10.2 bps)
+2026-11-30 15:16:04Z    FILLED lmt v6 MSFT @ 492.70 (signal 493.21, slip -10.2 bps)
+2026-11-30 15:16:05Z    FILLED mkt vM DIA @ 508.31 (signal 508.14, slip +3.3 bps)
+2026-11-30 15:16:05Z    FILLED lmt vM DIA @ 508.32 (signal 508.14, slip +3.5 bps)
+2026-11-30 15:16:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:16:07Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:16:07Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:16:08Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:16:11Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:16:13Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:18:58Z  A/B cycle done | signals=0 open=17 pending=0 closed=2186
+2026-11-30 15:21:12Z  A/B cycle | equity=$97,736.83 day=-339.17 dd=3694.51 | session=rth
+2026-11-30 15:21:13Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:21:13Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:21:14Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:21:15Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:21:18Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:21:21Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:23:15Z  A/B cycle done | signals=0 open=17 pending=0 closed=2186
+2026-11-30 15:26:03Z  A/B cycle | equity=$97,647.11 day=-428.89 dd=3784.23 | session=rth
+2026-11-30 15:26:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:26:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:26:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:26:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:26:08Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:26:11Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:27:45Z  A/B cycle done | signals=0 open=17 pending=0 closed=2186
+2026-11-30 15:31:03Z  A/B cycle | equity=$97,691.94 day=-384.06 dd=3739.40 | session=rth
+2026-11-30 15:31:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:31:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:31:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:31:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:31:09Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:31:14Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:33:15Z    SIGNAL vM QQQ SHORT bar=2026-11-30 15:10:00 sig_px=654.13 tgt=645.79 stop=658.30 qty=1
+2026-11-30 15:33:16Z    OPT BUY QQQ261130P00654000 x4 limit 2.47 [vM-OPT short]
+2026-11-30 15:33:19Z  A/B cycle done | signals=1 open=17 pending=2 closed=2186
+2026-11-30 15:36:05Z  A/B cycle | equity=$97,509.09 day=-566.91 dd=3922.25 | session=rth
+2026-11-30 15:36:05Z    FILLED mkt vM QQQ @ 653.91 (signal 654.13, slip -3.4 bps)
+2026-11-30 15:36:06Z    FILLED lmt vM QQQ @ 654.25 (signal 654.13, slip +1.8 bps)
+2026-11-30 15:36:07Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:36:08Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:36:08Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:36:10Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:36:13Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:36:17Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:36:39Z    OPT FILLED QQQ261130P00654000 x4 @ 2.46
+2026-11-30 15:38:22Z  A/B cycle done | signals=0 open=19 pending=0 closed=2186
+2026-11-30 15:41:09Z  A/B cycle | equity=$97,296.67 day=-779.33 dd=4134.67 | session=rth
+2026-11-30 15:41:09Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:41:10Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:41:11Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:41:12Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:41:16Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:41:18Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:43:43Z  A/B cycle done | signals=1 open=19 pending=0 closed=2186
+2026-11-30 15:46:03Z  A/B cycle | equity=$97,330.36 day=-745.64 dd=4100.98 | session=rth
+2026-11-30 15:46:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:46:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:46:07Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:46:08Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:46:13Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:46:18Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:48:09Z  A/B cycle done | signals=0 open=19 pending=0 closed=2186
+2026-11-30 15:51:03Z  A/B cycle | equity=$97,161.35 day=-914.65 dd=4269.99 | session=rth
+2026-11-30 15:51:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:51:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:51:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:51:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:51:09Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:51:13Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:53:04Z  A/B cycle done | signals=0 open=19 pending=0 closed=2186
+2026-11-30 15:56:03Z  A/B cycle | equity=$97,056.07 day=-1019.93 dd=4375.27 | session=rth
+2026-11-30 15:56:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:56:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:56:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 15:56:08Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 15:56:10Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:56:13Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 15:58:42Z  A/B cycle done | signals=0 open=19 pending=0 closed=2186
+2026-11-30 16:01:03Z  A/B cycle | equity=$97,079.82 day=-996.18 dd=4351.52 | session=rth
+2026-11-30 16:01:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:01:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:01:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:01:07Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:01:10Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:01:13Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:03:41Z  A/B cycle done | signals=0 open=19 pending=0 closed=2186
+2026-11-30 16:06:11Z  A/B cycle | equity=$97,062.24 day=-1013.76 dd=4369.10 | session=rth
+2026-11-30 16:06:14Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:06:15Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:06:17Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:06:19Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:06:24Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:06:29Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:09:20Z  A/B cycle done | signals=0 open=19 pending=0 closed=2186
+2026-11-30 16:11:03Z  A/B cycle | equity=$96,917.44 day=-1158.56 dd=4513.90 | session=rth
+2026-11-30 16:11:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:11:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:11:07Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:11:09Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:11:11Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:11:15Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:14:32Z  A/B cycle done | signals=3 open=19 pending=0 closed=2186
+2026-11-30 16:16:13Z  A/B cycle | equity=$96,865.55 day=-1210.45 dd=4565.79 | session=rth
+2026-11-30 16:16:14Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:16:16Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:16:17Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:16:18Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:16:23Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:16:28Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:19:53Z  A/B cycle done | signals=0 open=19 pending=0 closed=2186
+2026-11-30 16:21:17Z  A/B cycle | equity=$96,777.04 day=-1298.96 dd=4654.30 | session=rth
+2026-11-30 16:21:18Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:21:20Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:21:22Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:21:24Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:21:29Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:21:35Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:21:41Z    CLOSED mkt vM QQQ STOP pnl=-4.84
+2026-11-30 16:21:42Z    CLOSED lmt vM QQQ STOP pnl=-4.52
+2026-11-30 16:24:20Z  A/B cycle done | signals=0 open=17 pending=0 closed=2188
+2026-11-30 16:26:11Z  A/B cycle | equity=$96,792.47 day=-1283.53 dd=4638.87 | session=rth
+2026-11-30 16:26:13Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:26:14Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:26:15Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:26:17Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:26:20Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:26:24Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:29:03Z  A/B cycle done | signals=0 open=17 pending=0 closed=2188
+2026-11-30 16:31:12Z  A/B cycle | equity=$96,808.88 day=-1267.12 dd=4622.46 | session=rth
+2026-11-30 16:31:13Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:31:14Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:31:16Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:31:17Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:31:20Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:31:24Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:31:55Z    OPT SELL QQQ261130P00654000 x4 limit 1.03 (STOP, try 1)
+2026-11-30 16:34:13Z  A/B cycle done | signals=0 open=17 pending=0 closed=2188
+2026-11-30 16:36:04Z  A/B cycle | equity=$96,768.78 day=-1307.22 dd=4662.56 | session=rth
+2026-11-30 16:36:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:36:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:36:07Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:36:09Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:36:14Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:36:19Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:36:50Z    OPT CLOSED QQQ261130P00654000 STOP pnl=-572.00
+2026-11-30 16:39:34Z  A/B cycle done | signals=0 open=17 pending=0 closed=2188
+2026-11-30 16:41:11Z  A/B cycle | equity=$96,664.14 day=-1411.86 dd=4767.20 | session=rth
+2026-11-30 16:41:12Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:41:15Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:41:17Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:41:20Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:41:25Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:41:31Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:44:25Z  A/B cycle done | signals=0 open=17 pending=0 closed=2188
+2026-11-30 16:46:12Z  A/B cycle | equity=$96,640.66 day=-1435.34 dd=4790.68 | session=rth
+2026-11-30 16:46:13Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:46:15Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:46:16Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:46:17Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:46:22Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:46:29Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:49:45Z  A/B cycle done | signals=0 open=17 pending=0 closed=2188
+2026-11-30 16:51:08Z  A/B cycle | equity=$96,598.67 day=-1477.33 dd=4832.67 | session=rth
+2026-11-30 16:51:09Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:51:10Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:51:11Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:51:12Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:51:16Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:51:20Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:54:10Z  A/B cycle done | signals=0 open=17 pending=0 closed=2188
+2026-11-30 16:56:12Z  A/B cycle | equity=$96,612.84 day=-1463.16 dd=4818.50 | session=rth
+2026-11-30 16:56:13Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:56:15Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:56:16Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 16:56:17Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 16:56:21Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:56:25Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 16:58:58Z  A/B cycle done | signals=0 open=17 pending=0 closed=2188
+2026-11-30 17:01:03Z  A/B cycle | equity=$96,610.58 day=-1465.42 dd=4820.76 | session=rth
+2026-11-30 17:01:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 17:01:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 17:01:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 17:01:08Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 17:01:12Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 17:01:17Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 17:01:21Z    CLOSED mkt vM DIA TIME pnl=+0.64
+2026-11-30 17:01:24Z    CLOSED lmt vM DIA TIME pnl=+0.65
+2026-11-30 17:04:06Z  A/B cycle done | signals=0 open=15 pending=0 closed=2190
+2026-11-30 17:06:12Z  A/B cycle | equity=$96,729.62 day=-1346.38 dd=4701.72 | session=rth
+2026-11-30 17:06:14Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 17:06:16Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 17:06:17Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 17:06:19Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 17:06:23Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 17:06:27Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 17:06:30Z    CLOSED mkt v6 MSFT STOP pnl=-6.24
+2026-11-30 17:06:31Z    CLOSED lmt v6 MSFT STOP pnl=-6.25
+2026-11-30 17:09:01Z  A/B cycle done | signals=0 open=13 pending=0 closed=2192
+2026-11-30 17:16:13Z  A/B cycle | equity=$96,723.98 day=-1352.02 dd=4707.36 | session=rth
+2026-11-30 17:16:16Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 17:16:18Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 17:16:19Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 17:16:21Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 17:16:25Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 17:16:30Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 17:19:50Z  A/B cycle done | signals=3 open=13 pending=0 closed=2192
+2026-11-30 17:31:13Z  A/B cycle | equity=$96,693.81 day=-1382.19 dd=4737.53 | session=rth
+2026-11-30 17:31:14Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 17:31:16Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 17:31:17Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 17:31:18Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 17:31:22Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 17:31:26Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 17:33:54Z  A/B cycle done | signals=0 open=13 pending=0 closed=2192
+2026-11-30 17:46:03Z  A/B cycle | equity=$96,811.74 day=-1264.26 dd=4619.60 | session=rth
+2026-11-30 17:46:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 17:46:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 17:46:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 17:46:07Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 17:46:09Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 17:46:12Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 17:49:00Z  A/B cycle done | signals=0 open=13 pending=0 closed=2192
+2026-11-30 18:01:09Z  A/B cycle | equity=$96,902.05 day=-1173.95 dd=4529.29 | session=rth
+2026-11-30 18:01:12Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 18:01:13Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 18:01:14Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 18:01:16Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 18:01:20Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 18:01:23Z    CLOSED mkt v4 SPY TARGET pnl=+3.83
+2026-11-30 18:01:24Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 18:04:09Z  A/B cycle done | signals=0 open=12 pending=0 closed=2193
+2026-11-30 18:16:09Z  A/B cycle | equity=$96,898.74 day=-1177.26 dd=4532.60 | session=rth
+2026-11-30 18:16:11Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 18:16:12Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 18:16:15Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 18:16:16Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 18:16:21Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 18:16:26Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 18:19:41Z  A/B cycle done | signals=0 open=12 pending=0 closed=2193
+2026-11-30 18:31:05Z  A/B cycle | equity=$96,956.46 day=-1119.54 dd=4474.88 | session=rth
+2026-11-30 18:31:06Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 18:31:07Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 18:31:08Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 18:31:10Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 18:31:14Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 18:31:20Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 18:33:58Z  A/B cycle done | signals=0 open=12 pending=0 closed=2193
+2026-11-30 18:46:09Z  A/B cycle | equity=$96,938.26 day=-1137.74 dd=4493.08 | session=rth
+2026-11-30 18:46:11Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 18:46:13Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 18:46:15Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 18:46:16Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 18:46:23Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 18:46:25Z    CLOSED mkt v7 MSFT STOP pnl=-11.98
+2026-11-30 18:46:33Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 18:49:53Z  A/B cycle done | signals=0 open=11 pending=0 closed=2194
+2026-11-30 19:01:06Z  A/B cycle | equity=$96,957.92 day=-1118.08 dd=4473.42 | session=rth
+2026-11-30 19:01:08Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 19:01:09Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 19:01:10Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 19:01:12Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 19:01:16Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 19:01:19Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 19:03:55Z  A/B cycle done | signals=0 open=11 pending=0 closed=2194
+2026-11-30 19:16:03Z  A/B cycle | equity=$96,969.23 day=-1106.77 dd=4462.11 | session=rth
+2026-11-30 19:16:03Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 19:16:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 19:16:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 19:16:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 19:16:09Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 19:16:11Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 19:19:02Z  A/B cycle done | signals=1 open=11 pending=0 closed=2194
+2026-11-30 19:31:06Z  A/B cycle | equity=$96,979.98 day=-1096.02 dd=4451.36 | session=rth
+2026-11-30 19:31:08Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 19:31:09Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 19:31:11Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 19:31:12Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 19:31:16Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 19:31:19Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 19:34:11Z  A/B cycle done | signals=0 open=11 pending=0 closed=2194
+2026-11-30 19:46:04Z  A/B cycle | equity=$96,866.33 day=-1209.67 dd=4565.01 | session=rth
+2026-11-30 19:46:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 19:46:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 19:46:07Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 19:46:08Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 19:46:13Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 19:46:16Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 19:49:14Z  A/B cycle done | signals=0 open=11 pending=0 closed=2194
+2026-11-30 20:01:05Z  A/B cycle | equity=$96,980.70 day=-1095.30 dd=4450.64 | session=rth
+2026-11-30 20:01:07Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 20:01:08Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 20:01:09Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 20:01:11Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 20:01:16Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 20:01:20Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 20:04:13Z  A/B cycle done | signals=0 open=11 pending=0 closed=2194
+2026-11-30 20:16:03Z  A/B cycle | equity=$97,141.50 day=-934.50 dd=4289.84 | session=rth
+2026-11-30 20:16:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 20:16:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 20:16:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 20:16:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 20:16:09Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 20:16:11Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 20:18:45Z  A/B cycle done | signals=2 open=11 pending=0 closed=2194
+2026-11-30 20:31:03Z  A/B cycle | equity=$97,091.65 day=-984.35 dd=4339.69 | session=rth
+2026-11-30 20:31:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 20:31:05Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 20:31:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 20:31:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 20:31:09Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 20:31:11Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 20:33:14Z  A/B cycle done | signals=0 open=11 pending=0 closed=2194
+2026-11-30 20:46:03Z  A/B cycle | equity=$97,177.87 day=-898.13 dd=4253.47 | session=rth
+2026-11-30 20:46:04Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 20:46:04Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 20:46:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 20:46:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 20:46:09Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 20:46:11Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 20:48:16Z  A/B cycle done | signals=0 open=11 pending=0 closed=2194
+2026-11-30 21:01:04Z  A/B cycle | equity=$96,480.84 day=-1595.16 dd=4950.50 | session=ext
+2026-11-30 21:01:05Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 21:01:06Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 21:01:07Z    [syn exit error NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"}]
+2026-11-30 21:01:08Z    [time-exit order failed NVDA: POST /v2/orders -> 403: {"available":"4","code":40310000,"existing_qty":"4","held_for_orders":"0","message":"insufficient qty available for order (requested: 6, available: 4)","symbol":"NVDA"} — retrying next cycle]
+2026-11-30 21:01:11Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 21:01:13Z    [syn exit error AAPL: POST /v2/orders -> 403: {"available":"1","code":40310000,"existing_qty":"1","held_for_orders":"0","message":"insufficient qty available for order (requested: 2, available: 1)","symbol":"AAPL"}]
+2026-11-30 21:03:55Z  A/B cycle done | signals=0 open=11 pending=0 closed=2194

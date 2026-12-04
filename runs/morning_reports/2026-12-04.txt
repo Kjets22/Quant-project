@@ -1,0 +1,26 @@
+MORNING daily run  2026-12-04  (vM 6-ticker validated book + QQQ-wide exp + vMO 0DTE options QQQ/SPY)
+==================================================================
+data refresh: OK
+
+CHAMPION {"last_entry": 690, "nr": 0.3, "or_bars": 5, "rr": 2.0, "sides": "both", "volx": null}
+  QQQ ladder: arena_worst=+0.01%  gate=+4.78%  final=+6.65% (n=94)
+  QQQ stock forward since 2026-07-21: n=26 total=+0.08% win=54%
+  SPY stock forward since 2026-07-21: n=28 total=-0.80% win=57%
+  DIA stock forward since 2026-07-21: n=24 total=-2.76% win=46%
+  VTI stock forward since 2026-07-21: n=25 total=-0.97% win=56%
+  SCHX stock forward since 2026-07-21: n=26 total=-1.52% win=50%
+  OEF stock forward since 2026-07-21: n=27 total=-0.21% win=48%
+  QQQ WIDE nr<=0.4 (EXPERIMENTAL, not validated) forward: n=31 total=+1.12% win=55%
+  BOOK coverage since 2026-07-21: traded 51/97 days (53%) — goal ~50%
+
+vMO OPTIONS (0dte atm, 1%/side, fixed premium/trade)
+  QQQ vMO forward: n=26 total=+357.8% of premium win=50%
+    new option fill 2026-12-03: +111.6% of premium
+  SPY vMO forward: n=28 total=-164.1% of premium win=43%
+    new option fill 2026-12-03: +96.6% of premium
+
+CHALLENGER {"last_entry": 660, "nr": 0.3, "or_bars": 5, "rr": 3.0, "sides": "both", "volx": null}
+  forward since 2026-09-30: n=11 total=-0.92% vs champion -0.45% same span
+
+search: 20 new configs evaluated (1900 lifetime)
+  no config beat the champion's ladder today
